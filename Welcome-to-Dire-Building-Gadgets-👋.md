@@ -15,10 +15,11 @@ For a more in-depth and visual guide have a look at Direwolf20's official spotli
 `Building gadgets` has grown a lot since its initial release to the point that we have multiple tools for every occasion. Most of our tools a pretty self explanatory but in order to supply some helpful information, each tool has been documented below to give an in-depth understanding of how each tool functions.
   
 ### Details
-- The [[Building Gadget|gadget-building]] allows you to build structures using a set of different [[Building Modes|modes-building]].
-- The [[Exchanger Gadget|gadget-exchanger]] provides basic exchanging abilities using a set of different [[Exchanger Modes|modes-exchanger]].
-- The [[Copy Paste Gadget|gadget-copy-paste]] allows you to select a large radius to copy and paste in a different location.
+- The [[Building Gadget|Building-Gadget]] allows you to build structures using a set of different [[Building Modes|modes-building]].
+- The [[Exchanger Gadget|Exchanger-Gadget]] provides basic exchanging abilities using a set of different [[Exchanger Modes|modes-exchanger]].
+- The [[Copy Paste Gadget|Copy-Paste-Gadget]] allows you to select a large radius to copy and paste in a different location.
+- The [[Destruction Gadget|Destruction-Gadget]] allows you to void a large area.
 
 ## Blocks
-- The [[Template Manager|block-template-manager]] provides a visual preview of the build whilst also providing the ability to copy new [[Pastes|info-pastes]] into the [[Copy Paste Gadget|gadget-copy-paste]].
-- The [[Construction Paste|block-construction-paste]] is an item that can be used to mimic blocks (note the blocks heading 😀) appearance acting as a cheaper or more convenient source of building resources.
+- The [[Template Manager|Template-Manager]] provides a visual preview of the build whilst also providing the ability to copy new [[Pastes|Paste-Data]] into the [[Copy Paste Gadget|gadget-copy-paste]].
+- The [[Construction Paste|Construction-Paste]] is an item that can be used to mimic blocks (note the blocks heading 😀) appearance acting as a cheaper or more convenient source of building resources.
