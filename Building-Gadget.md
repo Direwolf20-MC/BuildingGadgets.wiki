@@ -7,4 +7,4 @@ The building gadget allows you to build structures at range. Simply right click 
 - Visual Preview
 - Multiple [[Building Modes|modes-building]]
 - Up to `10` undo's
-
+- Radius of `15`
