@@ -7,7 +7,7 @@ The Destruction Gadget allows you to void large areas in a single action. To mai
 - Visual Preview
 - Custom X, Y, Z axis
 
-## Stats
+## Default Stats
 - Energy of `1,00,000`
 - A single undo
 - A range of `16x16x16` 
