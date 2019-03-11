@@ -1,14 +1,15 @@
+# Building Gadgets
 - [Home](https://github.com/Direwolf20-MC/BuildingGadgets/wiki/)
 
-# Gadgets
+## Gadgets
 - [[Building Gadget|gadget-building]]
 - [[Exchanger Gadget|gadget-exchanger]]
 - [[Copy Paste Gadget|gadget-copy-paste]]
 
-## Modes
+### Modes
 - [[Building Modes|modes-building]]
 - [[Exchanger Modes|modes-exchanger]]
 
-# Blocks
+## Blocks
 - [[Template Manager|block-template-manager]]
 - [[Construction Paste|block-construction-paste]]
