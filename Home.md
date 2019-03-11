@@ -21,5 +21,5 @@ For a more in-depth and visual guide have a look at Direwolf20's official spotli
 - The [[Destruction Gadget|Destruction-Gadget]] allows you to void a large area.
 
 ## Blocks
-- The [[Template Manager|Template-Manager]] provides a visual preview of the build whilst also providing the ability to copy new [[Pastes|Paste-Data]] into the [[Copy Paste Gadget|gadget-copy-paste]].
+- The [[Template Manager|Template-Manager]] provides a visual preview of the build whilst also providing the ability to copy new [[Pastes|Paste-Data]] into the [[Copy Paste Gadget|Copy-Paste-Gadget]].
 - The [[Construction Paste|Construction-Paste]] is an item that can be used to mimic blocks (note the blocks heading 😀) appearance acting as a cheaper or more convenient source of building resources.
