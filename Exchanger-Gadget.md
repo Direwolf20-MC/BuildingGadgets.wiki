@@ -6,6 +6,6 @@ The Exchanger Gadget Will swap the blocks you are looking at with the block the 
 - Multiple [[Exchanging Modes|Exchanger-Modes]]
 - Visual Preview
 
-## Stats
+## Default Stats
 - Energy of `500,000`
 - Radius of `15`
