@@ -1,0 +1,12 @@
+# Gadgets
+- [[Building Gadget|gadget-building]]
+- [[Exchanger Gadget|gadget-exchanger]]
+- [[Copy Paste Gadget|gadget-copy-paste]]
+
+## Modes
+- [[Building Modes|modes-building]]
+- [[Exchanger Modes|modes-exchanger]]
+
+# Blocks
+- [[Template Manager|block-template-manager]]
+- [[Construction Paste|block-construction-paste]]
