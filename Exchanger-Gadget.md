@@ -1,0 +1,11 @@
+#### Exchanger Gadget
+
+The Exchanger Gadget Will swap the blocks you are looking at with the block the tool is set to. Simply right click to swap the blocks, and sneak-right click to set the block type to place. 
+
+## Features
+- Multiple [[Exchanging Modes|Exchanger-Modes]]
+- Visual Preview
+
+## Stats
+- Energy of `500,000`
+- Radius of `15`
