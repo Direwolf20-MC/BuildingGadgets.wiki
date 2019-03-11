@@ -1,3 +1,5 @@
+- [Home](https://github.com/Direwolf20-MC/BuildingGadgets/wiki/)
+
 # Gadgets
 - [[Building Gadget|gadget-building]]
 - [[Exchanger Gadget|gadget-exchanger]]
