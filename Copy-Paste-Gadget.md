@@ -1,0 +1,33 @@
+# Copy Paste Gadget
+
+The Copy Paste Gadget will allow you to copy an area of a large area of blocks and paste it in a different location. The Copy Paste Gadget has multiple modes for each stage of the Copy and Paste process which are detailed below
+
+## Features
+- Ability to copy large areas of blocks
+- Visual Preview 
+- Visual Selection 
+- Ability to offset pastes from the block you're looking at
+- Ability to copy [[Pastes|Paste-Data]] from other users using the [[Template Manager|Template-Manager]]
+
+## Stats
+- Energy of `500,000`
+- Up to `10` undos
+- Max selection size of `125x125x125`, or max `32,768` blocks
+
+## Modes
+### Copy Mode
+Right click on the 'starting' block you'd like to copy. This will be where the paste of this structure is anchored at.
+
+Shift-Right click the opposing corner to form a cube. All blocks within the cube'd area will be copied to the tool.
+
+Shift-Right Click on empty space to open a small UI that allows you to manually adjust the copied area
+
+### Paste Mode
+
+Hold shift over the item in your inventory to expand the tooltip and see the blocks required to paste the current area
+
+Anchor mode works as usual.
+
+Use the `Range` hotkey to rotate while in paste mode.
+
+Right click to paste the structure into the world -- it will use blocks / paste from your inventory.
