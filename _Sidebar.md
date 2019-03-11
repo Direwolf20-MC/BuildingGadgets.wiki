@@ -5,6 +5,7 @@
 - [[Building Gadget|Building-Gadget]]
 - [[Exchanger Gadget|Exchanger-Gadget]]
 - [[Copy Paste Gadget|Copy-Paste-Gadget]]
+- [[Destruction Gadget|Destruction-Gadget]]
 
 ### Modes
 - [[Building Modes|Building-Modes]]
