@@ -8,7 +8,7 @@
 
 ### Modes
 - [[Building Modes|modes-building]]
-- [[Exchanger Modes|modes-exchanger]]
+- [[Exchanger Modes|Exchanger-Modes]]
 
 ## Blocks
 - [[Template Manager|block-template-manager]]
