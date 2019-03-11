@@ -15,8 +15,8 @@ For a more in-depth and visual guide have a look at Direwolf20's official spotli
 `Building gadgets` has grown a lot since its initial release to the point that we have multiple tools for every occasion. Most of our tools a pretty self explanatory but in order to supply some helpful information, each tool has been documented below to give an in-depth understanding of how each tool functions.
   
 ### Details
-- The [[Building Gadget|Building-Gadget]] allows you to build structures using a set of different [[Building Modes|modes-building]].
-- The [[Exchanger Gadget|Exchanger-Gadget]] provides basic exchanging abilities using a set of different [[Exchanger Modes|modes-exchanger]].
+- The [[Building Gadget|Building-Gadget]] allows you to build structures using a set of different [[Building Modes|Building-Modes]].
+- The [[Exchanger Gadget|Exchanger-Gadget]] provides basic exchanging abilities using a set of different [[Exchanger Modes|Exchanger-Modes]].
 - The [[Copy Paste Gadget|Copy-Paste-Gadget]] allows you to select a large radius to copy and paste in a different location.
 - The [[Destruction Gadget|Destruction-Gadget]] allows you to void a large area.
 
