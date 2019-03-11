@@ -16,7 +16,7 @@ For a more in-depth and visual guide have a look at Direwolf20's official spotli
   
 ### Details
 - The [[Building Gadget|gadget-building]] allows you to build structures using a set of different [[Building Modes|modes-building]].
-- The [[Exchanger Gadget|gadget-exchanger]] provides basic exchanging abilities.
+- The [[Exchanger Gadget|gadget-exchanger]] provides basic exchanging abilities using a set of different [[Exchanger Modes|modes-exchanger]].
 - The [[Copy Paste Gadget|gadget-copy-paste]] allows you to select a large radius to copy and paste in a different location.
 
 ## Blocks
