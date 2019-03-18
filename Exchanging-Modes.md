@@ -1,4 +1,4 @@
-# Exchanger Modes
+# Exchanging Modes
 
 - `Wall:` -  Exchanges in a Range x Range (Example: 3x3 or 5x5), around the block you're looking at. It will only exchange blocks that match the block you are looking at. 
 
