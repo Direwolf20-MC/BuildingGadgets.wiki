@@ -3,13 +3,13 @@
 
 ## Gadgets
 - [[Building Gadget|Building-Gadget]]
-- [[Exchanger Gadget|Exchanger-Gadget]]
+- [[Exchanging Gadget|Exchanging-Gadget]]
 - [[Copy Paste Gadget|Copy-Paste-Gadget]]
 - [[Destruction Gadget|Destruction-Gadget]]
 
 ### Modes
 - [[Building Modes|Building-Modes]]
-- [[Exchanger Modes|Exchanger-Modes]]
+- [[Exchanging Modes|Exchanging-Modes]]
 
 ## Blocks
 - [[Template Manager|Template-Manager]]
