@@ -3,7 +3,7 @@ Sometimes, building large structures can be a little tedious, and take a lot of 
 
 `Dire's Building Gadgets` aims to make building a little bit easier.
 
-For a more in-depth/visual (yet somewhat outdated) guide have a look at Direwolf20's official spotlights detailed here in [Part One](https://youtu.be/D4Ib4h7aTSk) and [Part Two](https://youtu.be/JS1Xx_kwQQ0).
+For a more in-depth/visual (yet somewhat outdated) guide, have a look at Direwolf20's official spotlights detailed here in [Part One](https://youtu.be/D4Ib4h7aTSk) and [Part Two](https://youtu.be/JS1Xx_kwQQ0).
 
 ### Tools / Gadgets
 - <img width="25" src="https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/src/main/resources/assets/buildinggadgets/textures/items/buildingtool.png?raw=true" /> The [[Building Gadget|Building-Gadget]] allows you to build structures using a set of different [[Building Modes|Building-Modes]].
