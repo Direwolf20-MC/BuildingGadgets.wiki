@@ -6,7 +6,7 @@ The Exchanging Gadget Will swap the blocks you are looking at with the block the
 - Multiple [[Exchanging Modes|Exchanging-Modes]]
 - Visual Preview
 
-## Default Stats
+## Default Stats (Config)
 - Radius of `15`
 - Up to `10` undos
 - Energy up to `500,000`
