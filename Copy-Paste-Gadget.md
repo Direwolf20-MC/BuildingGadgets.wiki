@@ -10,10 +10,13 @@ The Copy Paste Gadget will allow you to copy an area of a large area of blocks a
 - Ability to rotate pastes
 - Ability to copy [[Pastes|Paste-Data]] from other users using the [[Template Manager|Template-Manager]]
 
-## Default Stats
-- Energy of `500,000`
-- Up to `10` undos
+## Default Stats (Config)
 - Max selection size of `125x125x125`, or max `32,768` blocks
+- A single undo
+- Energy of `500,000`
+- Durability of `500`
+- Build-Cost of `50Rf`\\`1 durability` per block
+- Ability to overwrite blocks like lava/grass
 
 ## Modes
 ### Copy Mode
