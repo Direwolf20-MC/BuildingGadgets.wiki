@@ -7,6 +7,7 @@ The Copy Paste Gadget will allow you to copy an area of a large area of blocks a
 - Visual Preview 
 - Visual Selection 
 - Ability to offset pastes from the block you're looking at
+- Ability to rotate pastes
 - Ability to copy [[Pastes|Paste-Data]] from other users using the [[Template Manager|Template-Manager]]
 
 ## Default Stats
