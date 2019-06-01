@@ -7,5 +7,8 @@ The Exchanging Gadget Will swap the blocks you are looking at with the block the
 - Visual Preview
 
 ## Default Stats
-- Energy of `500,000`
 - Radius of `15`
+- Up to `10` undos
+- Energy up to `500,000`
+- Default durability of `500`
+- Build-Cost of `100Rf`\\`2` durability per block
