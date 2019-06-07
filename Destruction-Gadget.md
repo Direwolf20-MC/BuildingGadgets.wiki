@@ -12,7 +12,7 @@ The Destruction Gadget allows you to void large areas in a single action. To mai
 * A single undo
 * Energy of `1,000,000`
 * Durability of `10000`
-* Destruction-Cost of `200Rf`\`2 durability` per block
+* Destruction-Cost of `200Rf`\ `2 durability` per block
 * Ability to enable fuzzy mode
 * A cost multiplier of `2` for the fuzzy mode
 
