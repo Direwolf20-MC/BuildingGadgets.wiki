@@ -7,14 +7,14 @@ The Destruction Gadget allows you to void large areas in a single action. To mai
 - Visual Preview
 - Custom X, Y, Z axis
 
-## Default Stats
-* Max selection size of 16X16X16
+## Default Stats (Config)
+* Max selection size of `16X16X16`
 * A single undo
-* Energy of 1,000,000
-* Durability of 10000
-* Destruction-Cost of 200Rf\2 durability per block
+* Energy of `1,000,000`
+* Durability of `10000`
+* Destruction-Cost of `200Rf`\`2 durability` per block
 * Ability to enable fuzzy mode
-* A cost multiplier for the fuzzy mode
+* A cost multiplier of 2 for the fuzzy mode
 
 ## Gui
 Unlike the other Gadget's, the Destruction Gadget offers 2 Gui's:
