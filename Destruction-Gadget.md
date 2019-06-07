@@ -22,9 +22,9 @@ Unlike the other Gadget's, the Destruction Gadget offers 2 Gui's:
 * ![Active Overlay Icon](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-overlay.png?raw=true)Toggle `Overlay`. This controls whether a red box is painted around all destroyed blocks. Deactivating this will improve rendering performance, but of course you'll no longer see, what you're going to destroy!
 * ![Active Connected-Area Mode Icon](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-connected.png) Toggle `Connected Area Mode`. This let's the Gadget only destroy blocks, which have at least an indirect connection to the Block you are targeting - it will no longer target across a one block wide gap! Especially useful, for destroying blocks below lonely Endermen ;)...
 * ![Active Ray-Trace-Fluid Mode Icon](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-fluids.png) 
-* ![Active Render-Anchor](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-anchor.png)
-* ![The Undo Button](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-undo.png)
-* ![Active fuzzy mode](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-fuzzy.png)
+* ![Active Render-Anchor](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-anchor.png) Toggle the `Render Anchor`. This will anchor the currently selected destruction Area to it's position, allowing you to inspect it independently.
+* ![The Undo Button](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-undo.png) The `Undo Button`. Pretty self-explanatory.
+* ![Active fuzzy mode](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-fuzzy.png) Toggle `Fuzzy-Mode`. This allows the Destruction Gadget to void all blocks, not only ones that are identical to the block clicked. Notice that this Mode is disabled by default and must be enabled in the config, by the Server owner.
 ### Selection Gui
 ![The Destruction Gadget's selection Gui](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/gui/destruct-select.png)
 * Use the individual sliders to change the working Area of the Destruction Gadget in the described direction
