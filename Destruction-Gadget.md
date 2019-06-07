@@ -1,4 +1,4 @@
-# Destruction Gadget [WIP]
+# Destruction Gadget
 
 The Destruction Gadget allows you to void large areas in a single action. To maintain balance the Gadget will void  the blocks instead of dropping them. There is a single Undo if you accidentally use the tool. 
 
