@@ -3,7 +3,7 @@
 The building gadget allows you to build structures at range. Simply right click to place the blocks, and sneak-right click to set the block type to place. 
 
 ## Features
-- Multiple [Building Modes](##Building-Modes)
+- Multiple [Building Modes](##-Building-Modes)
 - Visual Preview
 
 ## Default Stats (Config)
