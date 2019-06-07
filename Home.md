@@ -7,7 +7,7 @@ For a more in-depth/visual (yet somewhat outdated) guide, have a look at Direwol
 
 ### Tools / Gadgets
 - <img width="25" src="https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/src/main/resources/assets/buildinggadgets/textures/items/buildingtool.png?raw=true" /> The [[Building Gadget|Building-Gadget]] allows you to build structures using a set of different [[Building Modes|Building-Gadget#Building-Modes]].
-- <img width="25" src="https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/src/main/resources/assets/buildinggadgets/textures/items/exchangertool.png?raw=true" /> The [[Exchanging Gadget|Exchanging-Gadget]] provides basic exchanging abilities using a set of different [[Exchanging Modes|Exchanging Gadget#Exchanging-Modes]].
+- <img width="25" src="https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/src/main/resources/assets/buildinggadgets/textures/items/exchangertool.png?raw=true" /> The [[Exchanging Gadget|Exchanging-Gadget]] provides basic exchanging abilities using a set of different [[Exchanging Modes|Exchanging-Gadget#Exchanging-Modes]].
 - <img width="25" src="https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/src/main/resources/assets/buildinggadgets/textures/items/copypastetool.png?raw=true" /> The [[Copy Paste Gadget|Copy-Paste-Gadget]] allows you to select a large radius to copy and paste in a different location.
 - <img width="25" src="https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/src/main/resources/assets/buildinggadgets/textures/items/destructiontool.png?raw=true" /> The [[Destruction Gadget|Destruction-Gadget]] allows you to void a large area.
 
