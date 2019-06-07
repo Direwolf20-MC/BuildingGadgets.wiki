@@ -25,3 +25,8 @@ Unlike the other Gadget's, the Destruction Gadget offers 2 Gui's:
 * ![Active Render-Anchor](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-anchor.png)
 * ![The Undo Button](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-undo.png)
 * ![Active fuzzy mode](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/icons/destruction-gui-fuzzy.png)
+### Selection Gui
+![The Destruction Gadget's selection Gui](https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/.github/wiki/gui/destruct-select.png)
+* Use the individual sliders to change the working Area of the Destruction Gadget in the described direction
+* Bear in mind that all directions are relative to the Block side clicked!
+* Bear in mind that you may only destruct a 16X16X16 cube in total!
