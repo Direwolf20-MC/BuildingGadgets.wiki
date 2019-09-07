@@ -1,4 +1,4 @@
-# <img width="25" src="https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/src/main/resources/assets/buildinggadgets/textures/logo/logo.png?raw=true" /> Welcome to Dire Building Gadgets 👋
+# <img width="25" src="https://github.com/Direwolf20-MC/BuildingGadgets/blob/master/src/main/resources/assets/buildinggadgets/textures/logo/logo.png?raw=true" /> Welcome to Dire's Building Gadgets 👋
 Sometimes, building large structures can be a little tedious, and take a lot of effort. Not all of us are great builders you know!
 
 `Dire's Building Gadgets` aims to make building a little bit easier.
