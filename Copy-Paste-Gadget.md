@@ -1,6 +1,8 @@
 # Copy Paste Gadget
 
-The Copy Paste Gadget will allow you to copy an area of a large area of blocks and paste it in a different location. The Copy Paste Gadget has multiple modes for each stage of the Copy and Paste process which are detailed below
+The Copy Paste Gadget will allow you to copy an area of a large area of blocks and paste it in a different location. The Copy Paste Gadget has multiple modes for each stage of the Copy and Paste process which are detailed below. 
+
+You can view the required Materials either on the tooltip or via the dedicated MaterialListGui (check your keybinds ;)). Using the MaterialListGui you're also able to copy a list of required Materials to your clibboard.
 
 ## Features
 - Ability to copy large areas of blocks
