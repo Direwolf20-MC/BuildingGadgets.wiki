@@ -11,6 +11,7 @@ You can view the required Materials either on the tooltip or via the dedicated M
 - Ability to offset pastes from the block you're looking at
 - Ability to rotate pastes
 - Ability to copy [[Pastes|Paste-Data]] from other users using the [[Template Manager|Template-Manager]]
+- Ability to undo your last build
 
 ## Default Stats (Config)
 - Max selection size of `125x125x125`, or max `32,768` blocks
