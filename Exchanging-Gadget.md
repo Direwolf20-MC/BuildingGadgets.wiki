@@ -11,7 +11,7 @@ The Exchanging Gadget Will swap the blocks you are looking at with the block the
 - Up to `10` undos
 - Energy up to `500,000`
 - Default durability of `10000`
-- Build-Cost of `100Rf`\\`2` durability per block
+- Build-Cost of `100Rf`~~\\`2` durability per block~~ (no longer possible as of 3.0.0 and higher)
 - As of 3.1.1 10 undo's
 
 ## Exchanging Modes
