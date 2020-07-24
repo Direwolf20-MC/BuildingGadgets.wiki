@@ -11,7 +11,7 @@
 - [[Template Manager|Template-Manager]]
 - [[Construction Paste|Construction-Paste]]
 
-## Changelogs
+## [[Changelogs|Changelogs]]
 - [[1.15 Changelog|Changelog-1.15]]
 - [[1.14 Changelog|Changelog-1.14]]
 - [[1.12 Changelog|Changelog-1.12]]
