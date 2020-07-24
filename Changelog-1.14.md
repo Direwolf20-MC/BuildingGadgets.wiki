@@ -1,5 +1,16 @@
 # Building Gadgets Changelog MC1.14
 
+## [3.2.0 - 1.14.4] - Unreleased
+
+### Fixed
+- Fixed Copy Paste Gadgets rotation failing to rotate blocks correctly. [#492](https://github.com/Direwolf20-MC/BuildingGadgets/pull/492/)
+- Fixed Charging Station not giving a bucket back after using it's contents. [#411](https://github.com/Direwolf20-MC/BuildingGadgets/pull/411/)
+- Fixed crash related to client only code running on the server [#416](https://github.com/Direwolf20-MC/BuildingGadgets/pull/416/)
+- Fixed a translation issue with Binding and unbinding your Gadget to an inventory.
+- Fixed translation gaps in the translation files. [#458](https://github.com/Direwolf20-MC/BuildingGadgets/issues/458/)
+- Fixed Copy Paste mode names being all caps
+- Fixed tile entity overlapping missing render...
+
 ## [3.1.1b - 1.14.4] - 2019-11-02
 A small note to this release: we know about chests not rendering in the in-game render. Please do not report this as it'll be fixed in the next version. Sorry about that.
 
