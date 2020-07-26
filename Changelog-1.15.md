@@ -1,4 +1,31 @@
-# Building Gadgets Changelog
+# Building Gadgets Changelog MC1.15
+
+## [3.4.0 - 1.15.2] - Unreleased
+
+### Added
+- 
+- Added 'out of' marker in the Contruction paste container item. You can now see the max size of the containers :D
+- Added zh_cn translations thanks to [@EnterFor](https://github.com/EnterFor) [#475](https://github.com/Direwolf20-MC/BuildingGadgets/pull/457)
+- Added a required items section to the template manager Gui which shows how many of which item you need for the template to be built.
+
+### Fixed
+- 
+- Fixed Alpha rendering on the Builders and Exchangers overlays 
+- Fixed Effect Block not registering it's render properly... [#472](https://github.com/Direwolf20-MC/BuildingGadgets/issues/472)
+- Fixed Copy Paste Gadgets rotation failing to rotate blocks correctly. [#492](https://github.com/Direwolf20-MC/BuildingGadgets/pull/492/)
+- Fixed a translation issue with Binding and unbinding your Gadget to an inventory.
+- Fixed translation gaps in the translation files. [#458](https://github.com/Direwolf20-MC/BuildingGadgets/issues/458/)
+- Fixed modes being all caps (part of #458)
+- Fixed crashing when an inventory cap is delayed or missing due to other mods. [#461](https://github.com/Direwolf20-MC/BuildingGadgets/issues/458/) [#465](https://github.com/Direwolf20-MC/BuildingGadgets/issues/465/) (actually fixed a bit ago but forgot to mention it in the changelog)
+
+### Changed
+- Added back the Bound Inventory highlight / overlay... 
+- Added back tile entity render to the Exchanger and Builder overlays...
+- Migrated all registries over to DeferredRegister
+- Remove translation keys from the config (not required and half implemented)
+
+### Dev
+- Removed abstract implemenation of the Construction Paste Container. It's now all one class...
 
 ## [3.3.5 - 1.15.2] - 2020-04-23
 ### Fixed
