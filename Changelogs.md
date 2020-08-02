@@ -1,6 +1,7 @@
 > We no longer maintain the CHANGELOG.md file on the master branch as we've opted to keep out wiki as the single point of truth for all version updates :D. This allows us to seperate each Minecraft versions updates instead of mixing them all into one.
 
 # Change logs
+- [[1.16 Changelog|Changelog-1.16]]
 - [[1.15 Changelog|Changelog-1.15]]
 - [[1.14 Changelog|Changelog-1.14]]
 - [[1.12 Changelog|Changelog-1.12]]
