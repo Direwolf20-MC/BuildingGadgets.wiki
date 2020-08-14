@@ -1,4 +1,4 @@
-## [3.5.0 - 1.16.1] - Unreleased
+## [3.5.0 - 1.16.1] - 2020-08-14
 > Note Most of what has been noted here is also in the `3.4.0` release of Building Gadgets for 1.15 as I've mirrored the releases
 
 ### Added
