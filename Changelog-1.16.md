@@ -1,8 +1,13 @@
-## [3.5.1 - 1.16.1] - UNRELEASED
+## [3.5.1 - 1.16.1] - 2020-08-21
+### Changed
+- Removed undo from Exchanger as it should have never had it in the first instance
+
 ### Fixed
+- Fixed silk touch enchange with the Exchanger. 
 - Fixed null pointer issues on Tiles by removing our onLoad call as the game handles this for us. 
 - Fixed Gadgets not using energy
-- Fixed #511 exchanger would not exchange mutated states of the same block.
+- Fixed [#511](https://github.com/Direwolf20-MC/BuildingGadgets/issues/511) exchanger would not exchange mutated states of the same block.
+- Fixed [#511](https://github.com/Direwolf20-MC/BuildingGadgets/issues/511) exchanger would incorrectly validate visible sides
 
 ## [3.5.0 - 1.16.1] - 2020-08-14
 > Note Most of what has been noted here is also in the `3.4.0` release of Building Gadgets for 1.15 as I've mirrored the releases
