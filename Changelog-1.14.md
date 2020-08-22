@@ -1,15 +1,29 @@
 # Building Gadgets Changelog MC1.14
 
-## [3.2.0 - 1.14.4] - Unreleased
+## [3.2.0 - 1.14.4] - 2020-08-22
+### Added
+- Improved the Destruction Gadgets Gui to be more clear when an area is out of bounds.
+
+### Changed
+- Removed undo from Exchanger as it should have never had it in the first instance
 
 ### Fixed
-- Fixed Copy Paste Gadgets rotation failing to rotate blocks correctly. [#492](https://github.com/Direwolf20-MC/BuildingGadgets/pull/492/)
+- Fixed silk touch enchange with the Exchanger. [#487](https://github.com/Direwolf20-MC/BuildingGadgets/issues/487)
+- Fixed [#511](https://github.com/Direwolf20-MC/BuildingGadgets/issues/511) exchanger would not exchange mutated states of the same block.
+- Fixed [#511](https://github.com/Direwolf20-MC/BuildingGadgets/issues/511) exchanger would incorrectly validate visible sides
+- Fixed Exchanger being able to exchange over an effect block...
+- Fixed Copy Paste Gadget no respecting blacklist [#450](https://github.com/Direwolf20-MC/BuildingGadgets/issues/450) (backport)
+- Fixed Inventory weirdness [#450](https://github.com/Direwolf20-MC/BuildingGadgets/issues/450) [#417](https://github.com/Direwolf20-MC/BuildingGadgets/issues/417) [#513](https://github.com/Direwolf20-MC/BuildingGadgets/issues/513) (backport)
+- Fixed Copy Paste Gadgets rotation failing to rotate blocks correctly. [#492](https://github.com/Direwolf20-MC/BuildingGadgets/pull/492/) (backport)
 - Fixed Charging Station not giving a bucket back after using it's contents. [#411](https://github.com/Direwolf20-MC/BuildingGadgets/pull/411/)
 - Fixed crash related to client only code running on the server [#416](https://github.com/Direwolf20-MC/BuildingGadgets/pull/416/)
 - Fixed a translation issue with Binding and unbinding your Gadget to an inventory.
 - Fixed translation gaps in the translation files. [#458](https://github.com/Direwolf20-MC/BuildingGadgets/issues/458/)
 - Fixed Copy Paste mode names being all caps
 - Fixed tile entity overlapping missing render...
+- Fixed Leaves being placed without their persistent state being set (meaning they'd vanish) [#386](https://github.com/Direwolf20-MC/BuildingGadgets/issues/386/)
+- Fixed our Gadgets being used by a battery by other mods [#373](https://github.com/Direwolf20-MC/BuildingGadgets/issues/373/)
+- Fixed crashing when an inventory cap is delayed or missing due to other mods. [#461](https://github.com/Direwolf20-MC/BuildingGadgets/issues/458/) [#465](https://github.com/Direwolf20-MC/BuildingGadgets/issues/465/) (actually fixed a bit ago but forgot to mention it in the changelog)
 
 ## [3.1.1b - 1.14.4] - 2019-11-02
 A small note to this release: we know about chests not rendering in the in-game render. Please do not report this as it'll be fixed in the next version. Sorry about that.
