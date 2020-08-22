@@ -1,15 +1,25 @@
 # Building Gadgets Changelog MC1.15
 
-## [3.4.0 - 1.15.2] - Unreleased
+## [3.4.0 - 1.15.2] - 2020-08-22
 
 ### Added
-- 
+- Improved the Destruction Gadgets Gui to be more clear when an area is out of bounds.
 - Added 'out of' marker in the Contruction paste container item. You can now see the max size of the containers :D
 - Added zh_cn translations thanks to [@EnterFor](https://github.com/EnterFor) [#475](https://github.com/Direwolf20-MC/BuildingGadgets/pull/457)
 - Added a required items section to the template manager Gui which shows how many of which item you need for the template to be built.
 
+### Changed
+- Removed undo from Exchanger as it should have never had it in the first instance
+
 ### Fixed
-- 
+- Fixed silk touch enchange with the Exchanger. [#487](https://github.com/Direwolf20-MC/BuildingGadgets/issues/487)
+- Fixed [#511](https://github.com/Direwolf20-MC/BuildingGadgets/issues/511) exchanger would not exchange mutated states of the same block.
+- Fixed [#511](https://github.com/Direwolf20-MC/BuildingGadgets/issues/511) exchanger would incorrectly validate visible sides
+- Fixed Gadgets not using energy... [#512](https://github.com/Direwolf20-MC/BuildingGadgets/issues/512)
+- Fixed crash caused by passing null to some Tiles onLoad methods.
+- Fixed Exchanger being able to exchange over an effect block...
+- Fixed Copy Paste Gadget no respecting blacklist [#450](https://github.com/Direwolf20-MC/BuildingGadgets/issues/450) (backport)
+- Fixed Inventory weirdness [#450](https://github.com/Direwolf20-MC/BuildingGadgets/issues/450) [#417](https://github.com/Direwolf20-MC/BuildingGadgets/issues/417) [#513](https://github.com/Direwolf20-MC/BuildingGadgets/issues/513)
 - Fixed Alpha rendering on the Builders and Exchangers overlays 
 - Fixed Effect Block not registering it's render properly... [#472](https://github.com/Direwolf20-MC/BuildingGadgets/issues/472)
 - Fixed Copy Paste Gadgets rotation failing to rotate blocks correctly. [#492](https://github.com/Direwolf20-MC/BuildingGadgets/pull/492/)
