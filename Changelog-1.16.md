@@ -1,3 +1,16 @@
+## [3.6.0 - 1.16.2] - 2020-09-12
+### Changed
+- Ported to 1.16.2
+
+### Fixed
+- Fixed Undo data storing the wrong dimension data
+- Fixed issue with inventory linking after dimension changes
+
+### Dev notes
+- Jei not on this update yet
+- Tooltip events are waiting on a Forge PR
+- Bad code has been moved to a tainted package to flag for rewrites / refactors / cleaning.
+
 ## [3.5.1 - 1.16.1] - 2020-08-21
 ### Changed
 - Removed undo from Exchanger as it should have never had it in the first instance
