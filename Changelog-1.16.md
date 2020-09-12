@@ -10,6 +10,7 @@
 - Jei not on this update yet
 - Tooltip events are waiting on a Forge PR
 - Bad code has been moved to a tainted package to flag for rewrites / refactors / cleaning.
+- Moved away from mixed mappings to MCP mappings
 
 ## [3.5.1 - 1.16.1] - 2020-08-21
 ### Changed
