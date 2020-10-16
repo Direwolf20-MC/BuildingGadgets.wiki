@@ -1,3 +1,14 @@
+## [3.7.1 - 1.16.3] - 2020-10-16
+### Changed
+- Enabled JEI support again now they've released
+- Updated some code for mappings and forge changes
+
+### Fixed
+- An event causing block duplication due to mass code rewrite in the inventory system
+- Blocks being able to be placed in invalid locations
+- Being able to select invalid blocks and build them.
+- Fixed some naughty events never reporting that they finished :eyes:
+
 ## [3.7.0 - 1.16.3] - 2020-09-12
 ### Changed
 - Ported to 1.16.3
