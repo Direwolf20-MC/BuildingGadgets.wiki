@@ -1,5 +1,17 @@
 # Building Gadgets Changelog MC1.15
 
+## [3.4.1 - 1.15.2] - unreleased
+
+### Fixed
+- Fixed duplication bug with inventories thanks to [@hvdklauw](https://github.com/hvdklauw) [#527](https://github.com/Direwolf20-MC/BuildingGadgets/pull/527)
+- Fixed linked inventories not showing blocks in the live render [#407](https://github.com/Direwolf20-MC/BuildingGadgets/issues/407)
+- Fixed TileEntity Renders inside the tooltip having layering issues [#533](https://github.com/Direwolf20-MC/BuildingGadgets/issues/533)
+- Don't allow selection of -1 hardness & more blacklists [#520](https://github.com/Direwolf20-MC/BuildingGadgets/issues/520)
+- Fixed being able to select top half of plants [#520](https://github.com/Direwolf20-MC/BuildingGadgets/issues/520)
+- Fixed block placement not being validated against native methods [#520](https://github.com/Direwolf20-MC/BuildingGadgets/issues/520)
+- Fixed quark and other tileEntities crashing the game on building [#524](https://github.com/Direwolf20-MC/BuildingGadgets/issues/524)
+
+
 ## [3.4.0 - 1.15.2] - 2020-08-22
 
 ### Added
