@@ -10,7 +10,9 @@
 - Fixed being able to select top half of plants [#520](https://github.com/Direwolf20-MC/BuildingGadgets/issues/520)
 - Fixed block placement not being validated against native methods [#520](https://github.com/Direwolf20-MC/BuildingGadgets/issues/520)
 - Fixed quark and other tileEntities crashing the game on building [#524](https://github.com/Direwolf20-MC/BuildingGadgets/issues/524)
-
+- Partial fix for crash when attempting to render a block that requires special data [#536](https://github.com/Direwolf20-MC/BuildingGadgets/issues/536)
+- Fixed loading older templates into the game causing confusing errors to be displayed [#517](https://github.com/Direwolf20-MC/BuildingGadgets/issues/517)
+- Fix for [#526](https://github.com/Direwolf20-MC/BuildingGadgets/issues/526) and [#522](https://github.com/Direwolf20-MC/BuildingGadgets/issues/522) by using default state on block selection
 
 ## [3.4.0 - 1.15.2] - 2020-08-22
 
