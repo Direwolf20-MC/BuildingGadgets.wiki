@@ -1,3 +1,16 @@
+## [3.7.2 - 1.16.3] - 2020-10-30
+### Changed
+- Made the undo validation less strict to support mutated states (for now. needs system rewrites to fix this properly)
+
+### Fixed
+- Fixed template name not being saved to a template item or it's export [#516](https://github.com/Direwolf20-MC/BuildingGadgets/issues/516)
+- Fixed TileEntity Renders inside the tooltip having layering issues [#533](https://github.com/Direwolf20-MC/BuildingGadgets/issues/533)
+- Fixed linked inventories not showing blocks in the live render [#407](https://github.com/Direwolf20-MC/BuildingGadgets/issues/407)
+- Fixed loading older templates into the game causing confusing errors to be displayed [#517](https://github.com/Direwolf20-MC/BuildingGadgets/issues/517)
+- Partial fix for crash when attempting to render a block that requires special data [#536](https://github.com/Direwolf20-MC/BuildingGadgets/issues/536)
+- Fix for [#526](https://github.com/Direwolf20-MC/BuildingGadgets/issues/526) and [#522](https://github.com/Direwolf20-MC/BuildingGadgets/issues/522) by using default state on block selection
+- Fixed `Connected Surface` mode for the Building Gadget and the Exchanging Gadget [#467](https://github.com/Direwolf20-MC/BuildingGadgets/issues/467)
+
 ## [3.7.1 - 1.16.3] - 2020-10-16
 ### Changed
 - Enabled JEI support again now they've released
