@@ -2,6 +2,9 @@
 
 ## [3.4.1 - 1.15.2] - 2020-10-30
 
+### Changed
+- Made the undo validation less strict to support mutated states (until 1.16)
+
 ### Fixed
 - Fixed duplication bug with inventories thanks to [@hvdklauw](https://github.com/hvdklauw) [#527](https://github.com/Direwolf20-MC/BuildingGadgets/pull/527)
 - Fixed linked inventories not showing blocks in the live render [#407](https://github.com/Direwolf20-MC/BuildingGadgets/issues/407)
