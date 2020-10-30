@@ -1,6 +1,6 @@
 # Building Gadgets Changelog MC1.15
 
-## [3.4.1 - 1.15.2] - unreleased
+## [3.4.1 - 1.15.2] - 2020-10-30
 
 ### Fixed
 - Fixed duplication bug with inventories thanks to [@hvdklauw](https://github.com/hvdklauw) [#527](https://github.com/Direwolf20-MC/BuildingGadgets/pull/527)
@@ -13,6 +13,7 @@
 - Partial fix for crash when attempting to render a block that requires special data [#536](https://github.com/Direwolf20-MC/BuildingGadgets/issues/536)
 - Fixed loading older templates into the game causing confusing errors to be displayed [#517](https://github.com/Direwolf20-MC/BuildingGadgets/issues/517)
 - Fix for [#526](https://github.com/Direwolf20-MC/BuildingGadgets/issues/526) and [#522](https://github.com/Direwolf20-MC/BuildingGadgets/issues/522) by using default state on block selection
+- Fixed `Connected Surface` mode for the Building Gadget and the Exchanging Gadget [#467](https://github.com/Direwolf20-MC/BuildingGadgets/issues/467)
 
 ## [3.4.0 - 1.15.2] - 2020-08-22
 
