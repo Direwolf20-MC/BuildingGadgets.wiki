@@ -1,3 +1,21 @@
+## [3.7.3 - 1.16.4] - 2020-12-20
+### Added
+- `Fluid Only Mode` to the Destruction Gadget allowing for the gadget to only remove fluids instead of both :droplet: - [@michaelhillcox](https://github.com/michaelhillcox) [#539](https://github.com/Direwolf20-MC/BuildingGadgets/issues/539)
+- Template manager now supports **ALL** templates from `1.14+` this only works from this version onwards. Missing blocks will be ignored. - [@michaelhillcox](https://github.com/michaelhillcox) 
+
+### Changed
+- The Copy and Paste Gadget no longer removes it's anchor automatically. You have to do it manually. This is to allow for large builds to be built in stages. - [@hvdklauw](https://github.com/hvdklauw) [#565](https://github.com/Direwolf20-MC/BuildingGadgets/pull/565)
+- Templates are now on version `2.1.0` to mark a stable version. 
+
+### Fixed
+- An issue introduced in the last release that stopped any Templates working :facepalm: - [@michaelhillcox](https://github.com/michaelhillcox) [#551](https://github.com/Direwolf20-MC/BuildingGadgets/issues/551) 
+- Effect block updating the blocks around it too early. Torches no longer pop off when using the Exchanger :fire: - [@michaelhillcox](https://github.com/michaelhillcox) [#561](https://github.com/Direwolf20-MC/BuildingGadgets/issues/561) 
+- An issue causing Construction Paste Blocks to forget their mimic block - [@hvdklauw](https://github.com/hvdklauw) [#548](https://github.com/Direwolf20-MC/BuildingGadgets/pull/548) 
+- The Pasting Gui (in the Copy Paste Gadget's flow) now retains and re-loads the gadgets pasting offset - [@hvdklauw](https://github.com/hvdklauw) [#566](https://github.com/Direwolf20-MC/BuildingGadgets/pull/566) 
+- The gadget being indicated as repairable which is causing issues with mods that repair items... Whoops... - [@hvdklauw](https://github.com/hvdklauw) [#557](https://github.com/Direwolf20-MC/BuildingGadgets/pull/557)
+- The Copy and Paste gadget messing with states in a weird way... This covers a few issues with the paste function of the template system. - [@hvdklauw](https://github.com/hvdklauw) [#554](https://github.com/Direwolf20-MC/BuildingGadgets/pull/554)
+- The Copy and Paste gadget losing it's orientation on copy - [@hvdklauw](https://github.com/hvdklauw) [#554](https://github.com/Direwolf20-MC/BuildingGadgets/pull/554)
+
 ## [3.7.2 - 1.16.3] - 2020-10-30
 ### Changed
 - Made the undo validation less strict to support mutated states (for now. needs system rewrites to fix this properly)
