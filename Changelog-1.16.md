@@ -1,3 +1,21 @@
+## [3.8.0 - 1.16.5] - 2021-02-15
+### Added
+- Added a `Open Material List` button to the `Copy Paste Gadget`'s Radial menu gui
+- Added `Door` support* to the Copy Paste Gadget... It's... Hmm, Working at least. You break it, you bought it. 
+
+### Changed
+- Changed the hardness of the Construction blocks to allow them to be broken easier
+- Added the shovel as a tool to mine Construction Paste Power
+- Updated to Minecraft `1.16.5`
+
+### Fixed
+- Stopped the Construction Block crashing the game when being placed manually (You're not meant to do that :/ haha) [#569](https://github.com/Direwolf20-MC/BuildingGadgets/issues/569)
+- Fixed Construction Block's break and broken particles not render / rendering the purple missing texture
+- Removed a debug message: `hi`... Whoops, sorry server owners
+- Resolved a rare crash with Effect Block Tiles [#610](https://github.com/Direwolf20-MC/BuildingGadgets/issues/610)
+- Fixed an issue causing the Exchanging Gadget being blocked by a `Block == Block` check instead of a `State == State` [#591](https://github.com/Direwolf20-MC/BuildingFGadgets/issues/591)
+- Disallowed `Spawners` from being selected to build & exchange. [#584](https://github.com/Direwolf20-MC/BuildingGadgets/issues/584)
+
 ## [3.7.3 - 1.16.4] - 2020-12-20
 ### Added
 - `Fluid Only Mode` to the Destruction Gadget allowing for the gadget to only remove fluids instead of both :droplet: - [@michaelhillcox](https://github.com/michaelhillcox) [#539](https://github.com/Direwolf20-MC/BuildingGadgets/issues/539)
