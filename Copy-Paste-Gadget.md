@@ -2,7 +2,7 @@
 
 The Copy Paste Gadget will allow you to copy an area of a large area of blocks and paste it in a different location. The Copy Paste Gadget has multiple modes for each stage of the Copy and Paste process which are detailed below.
 
-You can view the required Materials either on the tooltip or via the dedicated MaterialListGui (check your keybinds ;)). Using the MaterialListGui you're also able to copy a list of required Materials to your clibboard.
+You can view the required Materials either on the tooltip or via the dedicated MaterialListGui (check your keybinds ;)). Using the MaterialListGui you're also able to copy a list of required Materials to your clipboard.
 
 ## Features
 
@@ -18,9 +18,8 @@ You can view the required Materials either on the tooltip or via the dedicated M
 
 - Max selection size of `125x125x125`, or max `32,768` blocks
 - A single undo
-- Energy of `500,000`
 - Durability of `500`
-- Build-Cost of `50Rf`\\`1 durability` per block
+- Build-Cost of `50Rf`
 - Ability to overwrite blocks like lava/grass
 
 ## Modes
