@@ -1,6 +1,6 @@
 # Template Manager
 
-The Template Manager provides a visual element to preview what the [[Copy Paste Gadget|Copy-Paste-Gadget]] currently has selected as well as providing an interface to copy in [[Pastes|Paste-Data]] from the community. 
+The Template Manager provides a visual element to preview what the [[Copy Paste Gadget|Copy-Paste-Gadget]] currently has selected as well as providing an interface to copy in [[Templates|Template]] from the community.
 
 ## How to use
 
