@@ -1,3 +1,10 @@
+## [3.8.2 - 1.16.5] - 2021-10-21
+
+### Fixed
+- Crashing issue due to race conditions
+- An issue showing an incorrect value for the Destruction gadget not showing the correct value for area size
+- Possible fix for effect blocks staying invisible 
+
 ## [3.8.0 - 1.16.5] - 2021-02-15
 ### Added
 - Added a `Open Material List` button to the `Copy Paste Gadget`'s Radial menu gui
