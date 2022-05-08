@@ -22,4 +22,4 @@ Another great question that you'll not like the answer to...
 
 - All of Minecrafts native inventory blocks
 - Any modded block using the `IItemHandler` or an `ItemHandler Capability` correctly / normally.
-- That's it... Sorry... Please make a PR if you want us to support your mod. We are actively working on re-adding support for AE2 and Refinded storage.
+- That's it... Sorry... Please make a PR if you want us to support your mod. We are actively working on re-adding support for AE2 and Refined storage.
